@@ -9,6 +9,7 @@
 - [文本转语音并下载工具](https://lidengkedev.github.io/example/html/202509101034.html): 将文本转为语音并录制下载到本地的工具
 - [文本转语音下载工具](https://lidengkedev.github.io/example/html/202509101730.html): 输入文字，调节语速音调，朗读并导出音频文件
 - [测评 · 自主掌控者 | 外物掌控者](https://lidengkedev.github.io/example/html/2026-07-31.html)
+- [豆包AI生成：创意3D画廊](https://lidengkedev.github.io/example/html/202603160920.html)
 - [江苏省电厂分布图](https://lidengkedev.github.io/example/html/202610120920.html): 在图片上映射江苏省电厂经纬坐标的位置
 - [通过浏览器选择本地视频文件并播放本地视频的播放器](https://lidengkedev.github.io/example/html/brower-video-player.html)
 - [视频预览管理器](https://lidengkedev.github.io/example/html/brower-video-preview.html): 需要使用HTTP服务才可以访问，也可以通过github访问。
